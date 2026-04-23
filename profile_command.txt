@@ -1,0 +1,7 @@
+ sudo env "PATH=$PATH" "PYTHONPATH=$PYTHONPATH" "LD_LIBRARY_PATH=$LD_LIBRARY_PATH" ncu --nvtx --nvtx-include "decode/" \
+    --metrics dram__bytes_read.sum,\
+lts__t_sectors_srcunit_tex_op_read.sum,\
+lts__t_sectors_srcunit_tex_op_read_lookup_hit.sum,\
+lts__t_sectors_srcunit_tex_op_read_lookup_miss.sum,\
+l1tex__t_bytes_pipe_lsu_mem_global_op_ld.sum \
+    --csv --log-file decode_memory_metrics_54d_0p.csv python3 test_green_ctx_pytorch.py

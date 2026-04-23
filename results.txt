@@ -1,0 +1,30 @@
+Baseline 1 elapsed time (ms):  321.375244140625
+
+-------
+
+With 36/36 SM split (decode/prefill)
+
+Baseline 2 elapsed time (ms):  384.27545166015625 (36/36 SM split)
+L1 requested bytes (all kernels): 2214.05 MB
+L2 read hit bytes  (all kernels): 428.00 MB
+
+Baseline 3 elapsed time decodes (ms):  833.3557739257812
+Baseline 3 elapsed time prefills (ms):  1321.8447265625
+
+One decode kernel:
+Memory requested by SMs (all kernels): 2214.05 MB
+L2 read hit bytes  (all kernels): 427.97 MB
+
+-------
+
+With 54/18 SM split (decode/prefill)
+Baseline 2 elapsed time (ms):  363.45343017578125 (54/18 SM split)
+L1 requested bytes (all kernels): 2214.05 MB
+L2 read hit bytes  (all kernels): 579.46 MB
+
+Baseline 3 elapsed time decodes (ms):  428.83685302734375
+Baseline 3 elapsed time prefills (ms):  1912.7254638671875
+
+One decode kernel:
+Memory requested by SMs (all kernels): 2214.05 MB
+L2 read hit (all kernels): 579.37 MB
