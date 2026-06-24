@@ -1,7 +1,7 @@
 import sys
 import pandas as pd
 
-df = pd.read_csv(sys.argv[1], skiprows = 2)
+df = pd.read_csv(sys.argv[1], skiprows = 9)
 # Metric Value often comes in as a string with thousands separators ("1,234,567")
 # or locale formatting. Clean before summing.
 df["Metric Value"] = (
